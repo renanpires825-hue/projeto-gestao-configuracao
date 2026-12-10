@@ -1,0 +1,11 @@
+# Projeto de Gerenciamento de Configuração
+
+Este projeto foi desenvolvido como atividade prática da disciplina Projeto de Software.
+
+O objetivo é demonstrar o uso do Git e do GitHub para controlar versões de arquivos de um projeto.
+
+**Ferramentas utilizadas:**
+- Git
+- GitHub
+
+**Atividade:** criação de repositório, clonagem do projeto, alteração de arquivos e envio das atualizações para o repositório remoto.
